@@ -1,0 +1,26 @@
+# Konfigurasi database
+config/database.php
+
+# File sistem
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Dependency (jika ada)
+/vendor/
+/node_modules/
+
+# File temporary
+*.tmp
+*.bak
+*.swp
+
+# Upload files (optional - uncomment jika tidak ingin menyimpan uploads)
+# /uploads/
+# /assets/uploads/
